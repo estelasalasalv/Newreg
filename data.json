@@ -1,5 +1,5 @@
 {
-  "updated_at": "24/12/2026 17:54",
+  "updated_at": "25/12/2026 13:38",
   "total": 2287,
   "entries": [
     {
@@ -20,7 +20,7 @@
       "filtro": "CNMC_C",
       "fecha_real": "2026-12-24",
       "scraped_at": "24/12/2026 13:47",
-      "es_nuevo": true
+      "es_nuevo": false
     },
     {
       "source": "BOE",
@@ -40,7 +40,7 @@
       "filtro": "MITERD",
       "fecha_real": "2026-12-24",
       "scraped_at": "24/12/2026 13:47",
-      "es_nuevo": true
+      "es_nuevo": false
     },
     {
       "source": "BOE",
@@ -60,7 +60,7 @@
       "filtro": "MITERD",
       "fecha_real": "2026-12-24",
       "scraped_at": "24/12/2026 13:47",
-      "es_nuevo": true
+      "es_nuevo": false
     },
     {
       "source": "BOE",
@@ -80,7 +80,7 @@
       "filtro": "MITERD",
       "fecha_real": "2026-12-24",
       "scraped_at": "24/12/2026 13:47",
-      "es_nuevo": true
+      "es_nuevo": false
     },
     {
       "source": "BOE",
@@ -100,7 +100,7 @@
       "filtro": "CNMC_C",
       "fecha_real": "2026-12-24",
       "scraped_at": "24/12/2026 13:47",
-      "es_nuevo": true
+      "es_nuevo": false
     },
     {
       "source": "BOE",
@@ -120,7 +120,7 @@
       "filtro": "CNMC_C",
       "fecha_real": "2026-12-24",
       "scraped_at": "24/12/2026 13:47",
-      "es_nuevo": true
+      "es_nuevo": false
     },
     {
       "source": "BOE",
@@ -140,7 +140,7 @@
       "filtro": "MITERD",
       "fecha_real": "2026-12-24",
       "scraped_at": "24/12/2026 13:46",
-      "es_nuevo": true
+      "es_nuevo": false
     },
     {
       "source": "BOE",
@@ -160,7 +160,7 @@
       "filtro": "MITERD",
       "fecha_real": "2026-12-24",
       "scraped_at": "24/12/2026 13:46",
-      "es_nuevo": true
+      "es_nuevo": false
     },
     {
       "source": "BOE",
@@ -180,7 +180,7 @@
       "filtro": "BOE",
       "fecha_real": "2026-12-24",
       "scraped_at": "24/12/2026 13:46",
-      "es_nuevo": true
+      "es_nuevo": false
     },
     {
       "source": "BOE",
@@ -200,7 +200,7 @@
       "filtro": "MITERD",
       "fecha_real": "2026-12-24",
       "scraped_at": "24/12/2026 13:46",
-      "es_nuevo": true
+      "es_nuevo": false
     },
     {
       "source": "BOE",
@@ -60150,7 +60150,7 @@
       "estado": "Abierta",
       "sector": "otros",
       "scraped_at": "17/12/2026 12:55",
-      "es_nuevo": true,
+      "es_nuevo": false,
       "es_prorrogada": false
     },
     {
