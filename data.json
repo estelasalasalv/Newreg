@@ -1,5 +1,5 @@
 {
-  "updated_at": "25/12/2026 17:54",
+  "updated_at": "26/12/2026 13:00",
   "total": 2287,
   "entries": [
     {
@@ -88737,7 +88737,7 @@
       "fecha_real": "2026-12-18",
       "anio": 2026,
       "scraped_at": "18/12/2026 12:37",
-      "es_nuevo": true
+      "es_nuevo": false
     },
     {
       "source": "CNMC_RSS",
@@ -89844,7 +89844,7 @@
       "fecha_real": "2026-12-18",
       "anio": 2026,
       "scraped_at": "18/12/2026 12:37",
-      "es_nuevo": true
+      "es_nuevo": false
     },
     {
       "source": "CNMC_N",
